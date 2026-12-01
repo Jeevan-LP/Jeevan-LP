@@ -36,7 +36,7 @@ I automate regression suites with **Java Selenium** and **Playwright (TypeScript
 
 <br>
 
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" width="48" height="48" alt="Playwright" title="Playwright" />
 
 </div>
 
