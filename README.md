@@ -32,11 +32,9 @@ I automate regression suites with **Java Selenium** and **Playwright (TypeScript
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,selenium,ts,postman,maven,jenkins,docker,git,github,githubactions,vscode&perline=6" alt="Tech stack icons" />
-
+<img src="https://skillicons.dev/icons?i=java,selenium,ts&perline=3" alt="Java, Selenium, TypeScript" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" width="48" height="48" alt="Playwright" title="Playwright" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=postman,maven&perline=2" alt="Postman, Maven" />
 <br>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" width="48" height="48" alt="Playwright" title="Playwright" />
+<img src="https://skillicons.dev/icons?i=jenkins,docker,git,github,githubactions,vscode&perline=6" alt="Jenkins, Docker, Git, GitHub, GitHub Actions, VS Code" />
 
 </div>
 
