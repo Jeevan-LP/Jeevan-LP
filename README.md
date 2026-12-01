@@ -52,7 +52,7 @@ I automate regression suites with **Java Selenium** and **Playwright (TypeScript
 
 ## 📂 Featured Projects
 
-### 🔹 [Java Selenium Automation Framework: ERP Expenses](https://github.com/Jeevan-LP/Java_Selenium_In4Suite_Expenses)
+### 🔹 Java Selenium Automation Framework: ERP Expenses
 A data-driven **Java Selenium** framework for an ERP expenses module.
 - **Page Object Model** with separate page classes for Work Order, Advance, Payment, Debit Note and Receipt
 - **TestNG** suites for full, grouped, batch and parallel execution
@@ -61,7 +61,7 @@ A data-driven **Java Selenium** framework for an ERP expenses module.
 
 `Java` `Selenium` `TestNG` `Maven` `Extent Reports` `Jenkins` `Docker`
 
-### 🔹 [Playwright TypeScript Automation Framework: ERP Expenses](https://github.com/Jeevan-LP/Typescript_Playwright_In4Suite_Expenses)
+### 🔹 Playwright TypeScript Automation Framework: ERP Expenses
 A **Playwright + TypeScript** framework for the Expenses and Finance flows.
 - **Page Object Model**, JSON test data and reusable helpers for nested iframes
 - Shared setup and teardown for login, logout and application checks
